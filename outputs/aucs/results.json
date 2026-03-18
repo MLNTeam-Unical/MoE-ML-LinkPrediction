@@ -1,0 +1,62 @@
+[
+    {
+        "timestamp": "2026-03-17 13:15:54",
+        "parameters": {
+            "dataset": "aucs",
+            "num_epochs": 100,
+            "learning_rate": 0.001,
+            "weight_decay": 0.0001,
+            "dropout": 0.3,
+            "batch_size": 128,
+            "hidden_size": 16,
+            "num_hidden_layers": 2,
+            "experts_path": "experts",
+            "num_folds": 1,
+            "expert_names": [
+                "gatne",
+                "bphgnn",
+                "hdmi",
+                "magma"
+            ],
+            "heuristic_names": [
+                "MAA",
+                "MCN",
+                "MJC",
+                "MPPR"
+            ],
+            "alpha": 0.5
+        },
+        "mean_results": {
+            "auc": 0.899234693877551,
+            "ap": 0.8876175798755686,
+            "mrr": 0.4777932385075242,
+            "hits@1": 0.2857142857142857,
+            "hits@5": 0.7142857142857143,
+            "hits@10": 0.9642857142857143,
+            "hits@50": 1.0,
+            "hits@100": 1.0,
+            "attention_scores": {
+                "gatne": 0.37315,
+                "bphgnn": 0.00331,
+                "hdmi": 0.08909,
+                "magma": 0.53445
+            }
+        },
+        "std_results": {
+            "auc": 0.0,
+            "ap": 0.0,
+            "mrr": 0.0,
+            "hits@1": 0.0,
+            "hits@5": 0.0,
+            "hits@10": 0.0,
+            "hits@50": 0.0,
+            "hits@100": 0.0,
+            "attention_scores": {
+                "gatne": 0.0,
+                "bphgnn": 0.0,
+                "hdmi": 0.0,
+                "magma": 0.0
+            }
+        }
+    }
+]
