@@ -1,10 +1,10 @@
-# MoE-ML-LinkPrediction (clean)
+# MoE-ML-LinkPrediction
 
 This repository contains the **core code** for the proposed Mixture-of-Experts (MoE) gating method for **link prediction in multilayer networks**, plus a **small sample dataset** to run a quick end-to-end demo.
 
 ## Paper
 
-This code accompanies the following paper:
+Please cite the following paper in any research product whose findings are based on the code or data provided within this repository:
 
 ```bibtex
 @article{la2026heuristic,
